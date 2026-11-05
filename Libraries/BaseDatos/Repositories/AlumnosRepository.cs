@@ -10,7 +10,7 @@ public class AlumnosRepository : Repository
     public AlumnosRepository(IMongoClient client, IOptions<MongoDbSettings> options) : base(client, options)
     {
         var db = client.GetDatabase(options.Value.DatabaseName);
-        this.alumnos = db.GetCollection<Alumno>("ALUMNOS");
+        this.alumnos = db.GetCollection<Alumno>("alumnos");
     }
 
     public async Task<List<Alumno>> ListarTodos()

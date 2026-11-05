@@ -1,0 +1,39 @@
+{
+  "Version": 1,
+  "Hash": "VAZCLtsegGZlV9kmJhUcHT9mIO/5Wmhlw7Yg76GLa5s=",
+  "Source": "Api",
+  "BasePath": "_content/Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Api\\wwwroot",
+      "Source": "Api",
+      "ContentRoot": "C:\\Users\\Centro de Computo\\Documents\\practicas programacion\\orientacion-educativa\\Services\\Api\\wwwroot\\",
+      "BasePath": "_content/Api",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\Centro de Computo\\Documents\\practicas programacion\\orientacion-educativa\\Services\\Api\\wwwroot\\fotos\\alumnos\\ejem.jpg",
+      "SourceId": "Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Centro de Computo\\Documents\\practicas programacion\\orientacion-educativa\\Services\\Api\\wwwroot\\",
+      "BasePath": "_content/Api",
+      "RelativePath": "fotos/alumnos/ejem.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\fotos\\alumnos\\ejem.jpg"
+    }
+  ]
+}
