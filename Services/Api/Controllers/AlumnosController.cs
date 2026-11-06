@@ -82,7 +82,7 @@ public async Task<IActionResult> ActualizarFoto (long numControl)
         stream.CopyTo(fs);
         
         //Actualizar la foto del alumno
-        await this.repository.ActualizarFoto(numControl, $"{numControl}{extensionArchivo}"); 
+        await this.repository.ActualizarFoto(numControl,$"{numControl}{extensionArchivo}"); 
         
         return NoContent();
     

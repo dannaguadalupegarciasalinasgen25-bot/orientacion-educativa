@@ -5,4 +5,5 @@ namespace Api.Controllers;
 [ApiController]
 public class BaseApiController : Controller
 {
+    
 }
