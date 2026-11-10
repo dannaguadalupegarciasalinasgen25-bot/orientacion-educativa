@@ -10,7 +10,7 @@ function DatosAlumnoViewModel()
     const self = this;
 
     const hidNumControl = document.getElementById("hidNumControl");
-    
+    const archivo = document.getElementById("archivo"); 
     this.numControl = ko.observable(hidNumControl.value);
     this.nombre = ko.observable();
     this.carrera = ko.observable();
@@ -21,6 +21,44 @@ function DatosAlumnoViewModel()
 
     this.init = () => {
         obtenerAlumno();
+        archivo.addEventListener("change", self.CambiarFoto);
+    };
+
+    this.eliminarFoto = async () => {
+            const url = "http://localhost:5000/alumnos/" + self.numControl() + "/foto";
+            const resp = await fetch(url, {
+                method: "DELETE"
+            });
+
+            if(resp.ok){
+                self.fotografia("");
+                self.fotografia("/imagenes/credencial.jpg");
+            }
+    };
+
+    this.abrirSelectorFoto = () => {
+        archivo.click();
+    }
+
+    this.CambiarFoto = async () => {
+        if (!archivo.value){
+            return;
+            }
+
+            const data = new FormData();
+            data.append("archivo", archivo.files[0]);
+            const url = "http://localhost:5000/alumnos/" + self.numControl() + "/foto";
+            const resp = await fetch(url, {
+                method: "PATCH",
+                body: data
+            });
+
+            if(resp.ok){
+                const urlFoto = await resp.text();
+                const t = new Date().getTime();
+                self.fotografia(urlFoto + "?t=" + t); 
+                archivo.value = "";
+            }
     };
 
     const obtenerAlumno = async () => {
@@ -34,6 +72,12 @@ function DatosAlumnoViewModel()
             self.carrera(alumno.Carrera);
             self.semestre(alumno.Semestre);
             self.grupo(alumno.Grupo);
+            if(alumno.Foto){
+                self.fotografia(alumno.Foto );
+            }
+            else{
+                self.fotografia("/imagenes/credencial.jpg");
+            }
         }
     }
 }
