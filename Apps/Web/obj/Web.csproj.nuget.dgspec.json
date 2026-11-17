@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Centro de Computo\\Downloads\\practicas programacion\\orientacion-educativa\\Apps\\Web\\Web.csproj": {}
+    "C:\\Users\\diego\\OneDrive\\Archivos de Microsoft Copilot Chat\\Nueva carpeta\\control escolar\\orientacion-educativa\\Apps\\Web\\Web.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Centro de Computo\\Downloads\\practicas programacion\\orientacion-educativa\\Apps\\Web\\Web.csproj": {
+    "C:\\Users\\diego\\OneDrive\\Archivos de Microsoft Copilot Chat\\Nueva carpeta\\control escolar\\orientacion-educativa\\Apps\\Web\\Web.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Centro de Computo\\Downloads\\practicas programacion\\orientacion-educativa\\Apps\\Web\\Web.csproj",
+        "projectUniqueName": "C:\\Users\\diego\\OneDrive\\Archivos de Microsoft Copilot Chat\\Nueva carpeta\\control escolar\\orientacion-educativa\\Apps\\Web\\Web.csproj",
         "projectName": "Web",
-        "projectPath": "C:\\Users\\Centro de Computo\\Downloads\\practicas programacion\\orientacion-educativa\\Apps\\Web\\Web.csproj",
-        "packagesPath": "C:\\Users\\Centro de Computo\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Centro de Computo\\Downloads\\practicas programacion\\orientacion-educativa\\Apps\\Web\\obj\\",
+        "projectPath": "C:\\Users\\diego\\OneDrive\\Archivos de Microsoft Copilot Chat\\Nueva carpeta\\control escolar\\orientacion-educativa\\Apps\\Web\\Web.csproj",
+        "packagesPath": "C:\\Users\\diego\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\diego\\OneDrive\\Archivos de Microsoft Copilot Chat\\Nueva carpeta\\control escolar\\orientacion-educativa\\Apps\\Web\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\Centro de Computo\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\diego\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
@@ -24,6 +24,7 @@
         },
         "frameworks": {
           "net8.0": {
+            "framework": "net8.0",
             "targetAlias": "net8.0",
             "projectReferences": {}
           }
@@ -37,10 +38,12 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net8.0": {
+          "framework": "net8.0",
           "targetAlias": "net8.0",
           "imports": [
             "net461",
@@ -61,7 +64,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.413/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.403/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

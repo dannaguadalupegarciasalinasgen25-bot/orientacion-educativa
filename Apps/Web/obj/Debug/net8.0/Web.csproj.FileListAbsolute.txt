@@ -128,3 +128,37 @@ C:\Users\Centro de Computo\Downloads\practicas programacion\orientacion-educativ
 C:\Users\Centro de Computo\Downloads\practicas programacion\orientacion-educativa\Apps\Web\obj\Debug\net8.0\Web.pdb
 C:\Users\Centro de Computo\Downloads\practicas programacion\orientacion-educativa\Apps\Web\obj\Debug\net8.0\Web.genruntimeconfig.cache
 C:\Users\Centro de Computo\Downloads\practicas programacion\orientacion-educativa\Apps\Web\obj\Debug\net8.0\ref\Web.dll
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\bin\Debug\net8.0\appsettings.json
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\bin\Debug\net8.0\Web.staticwebassets.runtime.json
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\bin\Debug\net8.0\Web.staticwebassets.endpoints.json
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\bin\Debug\net8.0\Web.exe
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\bin\Debug\net8.0\Web.deps.json
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\bin\Debug\net8.0\Web.runtimeconfig.json
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\bin\Debug\net8.0\Web.dll
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\bin\Debug\net8.0\Web.pdb
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\obj\Debug\net8.0\Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\obj\Debug\net8.0\Web.AssemblyInfoInputs.cache
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\obj\Debug\net8.0\Web.AssemblyInfo.cs
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\obj\Debug\net8.0\Web.csproj.CoreCompileInputs.cache
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\obj\Debug\net8.0\Web.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\obj\Debug\net8.0\Web.RazorAssemblyInfo.cache
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\obj\Debug\net8.0\Web.RazorAssemblyInfo.cs
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\obj\Debug\net8.0\Web.sourcelink.json
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\obj\Debug\net8.0\scopedcss\bundle\Web.styles.css
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\obj\Debug\net8.0\scopedcss\projectbundle\Web.bundle.scp.css
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\obj\Debug\net8.0\Web.dll
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\obj\Debug\net8.0\refint\Web.dll
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\obj\Debug\net8.0\Web.pdb
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\obj\Debug\net8.0\Web.genruntimeconfig.cache
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Apps\Web\obj\Debug\net8.0\ref\Web.dll

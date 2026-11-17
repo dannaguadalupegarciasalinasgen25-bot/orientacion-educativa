@@ -50,3 +50,16 @@ C:\Users\Centro de Computo\Downloads\practicas programacion\orientacion-educativ
 C:\Users\Centro de Computo\Downloads\practicas programacion\orientacion-educativa\Libraries\BaseDatos\obj\Debug\net8.0\refint\BaseDatos.dll
 C:\Users\Centro de Computo\Downloads\practicas programacion\orientacion-educativa\Libraries\BaseDatos\obj\Debug\net8.0\BaseDatos.pdb
 C:\Users\Centro de Computo\Downloads\practicas programacion\orientacion-educativa\Libraries\BaseDatos\obj\Debug\net8.0\ref\BaseDatos.dll
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Libraries\BaseDatos\bin\Debug\net8.0\BaseDatos.deps.json
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Libraries\BaseDatos\bin\Debug\net8.0\BaseDatos.dll
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Libraries\BaseDatos\bin\Debug\net8.0\BaseDatos.pdb
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Libraries\BaseDatos\obj\Debug\net8.0\BaseDatos.csproj.AssemblyReference.cache
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Libraries\BaseDatos\obj\Debug\net8.0\BaseDatos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Libraries\BaseDatos\obj\Debug\net8.0\BaseDatos.AssemblyInfoInputs.cache
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Libraries\BaseDatos\obj\Debug\net8.0\BaseDatos.AssemblyInfo.cs
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Libraries\BaseDatos\obj\Debug\net8.0\BaseDatos.csproj.CoreCompileInputs.cache
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Libraries\BaseDatos\obj\Debug\net8.0\BaseDatos.sourcelink.json
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Libraries\BaseDatos\obj\Debug\net8.0\BaseDatos.dll
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Libraries\BaseDatos\obj\Debug\net8.0\refint\BaseDatos.dll
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Libraries\BaseDatos\obj\Debug\net8.0\BaseDatos.pdb
+C:\Users\diego\OneDrive\Archivos de Microsoft Copilot Chat\Nueva carpeta\control escolar\orientacion-educativa\Libraries\BaseDatos\obj\Debug\net8.0\ref\BaseDatos.dll
