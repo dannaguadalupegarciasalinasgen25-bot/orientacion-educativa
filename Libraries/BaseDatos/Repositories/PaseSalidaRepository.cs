@@ -20,19 +20,7 @@ public class PaseSalidaRepository : Repository
         await this.pases.InsertOneAsync(item);
     }
 
-    public async Task Modificar(PaseSalida item)
-    {
-        await this.pases.UpdateOneAsync(
-            x => x.Id == item.Id, 
-            Builders<PaseSalida>.Update
-            .Set(x => x.Fecha, item.Fecha)
-            .Set(x => x.Motivo, item.Motivo)
-            .Set(x => x.NombreTutor, item.NombreTutor)
-            .Set(x => x.Parentesco, item.Parentesco)
-            .Set(x => x.Telefono, item.Telefono)
-            .Set(x => x.Comentarios, item.Comentarios)
-            );
-    }
+    
 
     public async Task Eliminar (ObjectId id)
     {
@@ -51,5 +39,19 @@ public class PaseSalidaRepository : Repository
         var respuesta = await this.pases.FindAsync(x => x.NumControl == numControl);
         var pases = await respuesta.ToListAsync();
         return pases;
+    }
+
+    public async Task Modificar(PaseSalidaModificar item)
+    {
+         await this.pases.UpdateOneAsync(
+            x => x.Id == item.Id, 
+            Builders<PaseSalida>.Update
+            .Set(x => x.Fecha, item.Fecha)
+            .Set(x => x.Motivo, item.Motivo)
+            .Set(x => x.NombreTutor, item.NombreTutor)
+            .Set(x => x.Parentesco, item.Parentesco)
+            .Set(x => x.Telefono, item.Telefono)
+            .Set(x => x.Comentarios, item.Comentarios)
+            );
     }
 }
