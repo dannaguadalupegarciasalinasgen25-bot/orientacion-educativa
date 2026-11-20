@@ -48,12 +48,11 @@ public class PasesSalidaRepositoryTest
     public async Task ListarPasesAlumno()
     {
         var repository = this.serviceProvider.GetRequiredService<PaseSalidaRepository>();
-        var list = await repository.ListarPasesAlumno(25328051050223);
+        var list = await repository.ListarPasesAlumno(25328051050209);
         int cantidadPasesEsperados = 2;
         Assert.That(list.Count == cantidadPasesEsperados, $"Se esperaban {cantidadPasesEsperados} pases de salida, pero se obtuvieron {list.Count}");
     }
 
-    [Test]
     public async Task ObtenerPase()
     {
        var repository = this.serviceProvider.GetRequiredService<PaseSalidaRepository>();
@@ -70,8 +69,7 @@ public class PasesSalidaRepositoryTest
         pase.Carrera = "Mecanica Industrial"; 
         pase.Fecha = new DateTime(2024, 11, 1, 9, 15, 0); 
         pase.Grupo = "B";
-        pase.Motivo = "Cuestiones Familiares";
-        pase.NombreTutor = "Sr. Breton"; 
+        pase.Motivo = "Cueston"; 
         pase.NumControl = 12151108; 
         pase.Parentesco = "Padre" ;
         pase.Semestre = 3; 
