@@ -102,3 +102,4 @@ await this.repository.EliminarFoto(numControl);
 return NoContent();
     }
 }
+
