@@ -9,7 +9,7 @@ public class Libro
     public string Titulo { get; set; } = string.Empty;
     public string Autor { get; set; } = string.Empty;
     public string Editorial { get; set; } = string.Empty;
-    public int AnoPublicacion { get; set; }
+    public int AñoPublicacion { get; set; }
     public string GeneroLiterario { get; set; } = string.Empty;
     public string ISBN { get; set; } = string.Empty;
 }

@@ -28,6 +28,22 @@ builder.Services.AddSingleton<IMongoClient>(sp =>
 builder.Services.AddTransient<AlumnosRepository>();
 // Fin repositorios
 
+
+//Libros 
+
+var connectionString = builder.Configuration["MongoDB:ConnectionString"];
+var databaseName = builder.Configuration["MongoDB:DatabaseName"];
+
+var mongoClient = new MongoClient(connectionString);
+var mongoDatabase = mongoClient.GetDatabase(databaseName);
+
+builder.Services.AddSingleton<IMongoDatabase>(mongoDatabase);
+
+builder.Services.AddScoped<LibrosRepository>();
+
+//finlibros
+
+
 var app = builder.Build();
 
 
