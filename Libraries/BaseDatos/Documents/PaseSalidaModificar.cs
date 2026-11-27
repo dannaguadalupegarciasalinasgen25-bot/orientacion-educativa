@@ -9,10 +9,5 @@ public class PaseSalidaModificar
     public string NombreTutor { get; set; } = string.Empty;
     public string Parentesco { get; set; } = string.Empty;
     public string Motivo { get; set; } = string.Empty;
-    public string? Comentarios { get; set; }
-
-    
-
-            
-     
+    public string? Comentarios { get; set; } 
 }
