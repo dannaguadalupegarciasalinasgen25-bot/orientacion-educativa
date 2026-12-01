@@ -73,6 +73,7 @@ public class PaseSalidaController : BaseApiController
         pase.Carrera = alumno.Carrera;
         pase.Grupo = alumno.Grupo;
         pase.Semestre = alumno.Semestre;
+        pase.Fecha = DateTime.Now;
 
 
         await this.paseSalidaRepository.Insertar(pase);
