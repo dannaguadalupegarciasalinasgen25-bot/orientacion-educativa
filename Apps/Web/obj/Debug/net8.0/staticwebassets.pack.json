@@ -33,6 +33,10 @@
       "PackagePath": "staticwebassets\\js\\datos-alumno.js"
     },
     {
+      "Id": "C:\\Users\\Centro de Computo\\Documents\\practicas programacion\\orientacion-educativa\\Apps\\Web\\wwwroot\\js\\listado-pases-salida.js",
+      "PackagePath": "staticwebassets\\js\\listado-pases-salida.js"
+    },
+    {
       "Id": "C:\\Users\\Centro de Computo\\Documents\\practicas programacion\\orientacion-educativa\\Apps\\Web\\wwwroot\\js\\site.js",
       "PackagePath": "staticwebassets\\js\\site.js"
     },

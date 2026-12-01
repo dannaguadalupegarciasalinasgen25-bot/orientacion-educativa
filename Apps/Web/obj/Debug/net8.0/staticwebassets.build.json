@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "wQFZGbopsWbtiosoF7ZBpKlDHA8V07CiplAP6/CvFlM=",
+  "Hash": "GfmkTYOUMU/IAJsKobAsFRGvqG4SstfbbgJtRTD4t9Y=",
   "Source": "Web",
   "BasePath": "_content/Web",
   "Mode": "Default",
@@ -186,6 +186,25 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\js\\datos-alumno.js"
+    },
+    {
+      "Identity": "C:\\Users\\Centro de Computo\\Documents\\practicas programacion\\orientacion-educativa\\Apps\\Web\\wwwroot\\js\\listado-pases-salida.js",
+      "SourceId": "Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Centro de Computo\\Documents\\practicas programacion\\orientacion-educativa\\Apps\\Web\\wwwroot\\",
+      "BasePath": "_content/Web",
+      "RelativePath": "js/listado-pases-salida.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\listado-pases-salida.js"
     },
     {
       "Identity": "C:\\Users\\Centro de Computo\\Documents\\practicas programacion\\orientacion-educativa\\Apps\\Web\\wwwroot\\js\\site.js",

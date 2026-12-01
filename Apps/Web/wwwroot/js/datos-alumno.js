@@ -10,7 +10,10 @@ function DatosAlumnoViewModel()
     const self = this;
 
     const hidNumControl = document.getElementById("hidNumControl");
-    const archivo = document.getElementById("archivo"); 
+    const archivo = document.getElementById("archivo");
+    
+    this.listadoPases = new ListadoPases();
+
     this.numControl = ko.observable(hidNumControl.value);
     this.nombre = ko.observable();
     this.carrera = ko.observable();
@@ -21,6 +24,7 @@ function DatosAlumnoViewModel()
 
     this.init = () => {
         obtenerAlumno();
+        self.listadoPases.cargarPases();
         archivo.addEventListener("change", self.CambiarFoto);
     };
 
