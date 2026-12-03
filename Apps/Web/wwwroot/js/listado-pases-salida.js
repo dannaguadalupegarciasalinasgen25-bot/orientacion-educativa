@@ -20,4 +20,8 @@ function ListadoPases(){
             self.registros(datosProcesados);
         }
     };
+
+    this.eliminar = (registro) => {
+        console.log("registro", registro);
+    }
 }

@@ -5,12 +5,12 @@
       "PackagePath": "staticwebassets\\fotos\\alumnos\\253280051050169.jpg"
     },
     {
-      "Id": "C:\\Users\\Centro de Computo\\Documents\\practicas programacion\\orientacion-educativa\\Services\\Api\\wwwroot\\fotos\\alumnos\\253280051050209.jpg",
-      "PackagePath": "staticwebassets\\fotos\\alumnos\\253280051050209.jpg"
-    },
-    {
       "Id": "C:\\Users\\Centro de Computo\\Documents\\practicas programacion\\orientacion-educativa\\Services\\Api\\wwwroot\\fotos\\alumnos\\25328051050223.jpg",
       "PackagePath": "staticwebassets\\fotos\\alumnos\\25328051050223.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Centro de Computo\\Documents\\practicas programacion\\orientacion-educativa\\Services\\Api\\wwwroot\\fotos\\alumnos\\25328051050223.png",
+      "PackagePath": "staticwebassets\\fotos\\alumnos\\25328051050223.png"
     },
     {
       "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Api.Microsoft.AspNetCore.StaticWebAssets.props",

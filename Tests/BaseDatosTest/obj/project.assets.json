@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 3,
   "targets": {
     "net8.0": {
       "coverlet.collector/6.0.4": {
@@ -3125,19 +3125,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\diego\\.nuget\\packages\\": {}
+    "C:\\Users\\Centro de Computo\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\diego\\OneDrive\\Archivos de Microsoft Copilot Chat\\Nueva carpeta\\orientacion-educativa\\Tests\\BaseDatosTest\\BaseDatosTest.csproj",
+      "projectUniqueName": "C:\\Users\\Centro de Computo\\Documents\\practicas programacion\\orientacion-educativa\\Tests\\BaseDatosTest\\BaseDatosTest.csproj",
       "projectName": "BaseDatosTest",
-      "projectPath": "C:\\Users\\diego\\OneDrive\\Archivos de Microsoft Copilot Chat\\Nueva carpeta\\orientacion-educativa\\Tests\\BaseDatosTest\\BaseDatosTest.csproj",
-      "packagesPath": "C:\\Users\\diego\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\diego\\OneDrive\\Archivos de Microsoft Copilot Chat\\Nueva carpeta\\orientacion-educativa\\Tests\\BaseDatosTest\\obj\\",
+      "projectPath": "C:\\Users\\Centro de Computo\\Documents\\practicas programacion\\orientacion-educativa\\Tests\\BaseDatosTest\\BaseDatosTest.csproj",
+      "packagesPath": "C:\\Users\\Centro de Computo\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Centro de Computo\\Documents\\practicas programacion\\orientacion-educativa\\Tests\\BaseDatosTest\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\diego\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\Centro de Computo\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net8.0"
@@ -3147,11 +3147,10 @@
       },
       "frameworks": {
         "net8.0": {
-          "framework": "net8.0",
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\diego\\OneDrive\\Archivos de Microsoft Copilot Chat\\Nueva carpeta\\orientacion-educativa\\Libraries\\BaseDatos\\BaseDatos.csproj": {
-              "projectPath": "C:\\Users\\diego\\OneDrive\\Archivos de Microsoft Copilot Chat\\Nueva carpeta\\orientacion-educativa\\Libraries\\BaseDatos\\BaseDatos.csproj"
+            "C:\\Users\\Centro de Computo\\Documents\\practicas programacion\\orientacion-educativa\\Libraries\\BaseDatos\\BaseDatos.csproj": {
+              "projectPath": "C:\\Users\\Centro de Computo\\Documents\\practicas programacion\\orientacion-educativa\\Libraries\\BaseDatos\\BaseDatos.csproj"
             }
           }
         }
@@ -3165,12 +3164,10 @@
         "enableAudit": "true",
         "auditLevel": "low",
         "auditMode": "direct"
-      },
-      "SdkAnalysisLevel": "10.0.400"
+      }
     },
     "frameworks": {
       "net8.0": {
-        "framework": "net8.0",
         "targetAlias": "net8.0",
         "dependencies": {
           "Microsoft.Extensions.Configuration": {
@@ -3226,7 +3223,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.403/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.413/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
